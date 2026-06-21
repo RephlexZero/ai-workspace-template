@@ -1,0 +1,14 @@
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+*.swp
+*~
+
+# Local, per-machine Claude config (committed settings live in .claude/settings.json)
+.claude/settings.local.json
+
+# Common secret/env files — never commit these into raw/ or anywhere
+.env
+.env.*
+*.key
+*.pem
